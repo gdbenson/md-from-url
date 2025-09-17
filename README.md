@@ -27,7 +27,10 @@ Simple, local, open-source URL → clean Markdown CLI using ScrapeGraphAI.
 # Install uv if you haven't already
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
-# Install md-from-url as a tool
+# Install md-from-url directly from GitHub
+uv tool install git+https://github.com/gdbenson/md-from-url
+
+# Install from local directory
 uv tool install .
 
 # Or for development (editable install)
